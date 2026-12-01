@@ -1,5 +1,13 @@
 [
     {
+        "title": "Reverse Engineering the Human Brain",
+        "speaker": "Nicolas Vachicouras",
+        "affiliation": "Neurosoft Bioelectronics",
+        "date": "2026-11-13",
+        "image": "nicolas_vachicouras.jpg",
+        "youtube_url": "https://youtu.be/DQ2J8WiTpHk"
+    },
+    {
         "title": "From Ising Machines to Generative AI: A Probabilistic Computing Perspective",
         "speaker": "Kerem Camsari",
         "affiliation": "Department of Electrical & Computer Engineering, UCSB",
