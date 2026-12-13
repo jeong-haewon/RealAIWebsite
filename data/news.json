@@ -1,6 +1,13 @@
 {
   "news": [
     {
+      "title": "REAL AI at NeurIPS 2026!",
+      "date": "Dec 2026",
+      "content": "REAL AI for Science from UC Santa Barbara is at NeurIPS2026 this week, with 11 papers and one workshop across Sydney, Atlanta and Paris.",
+      "link": "https://www.linkedin.com/posts/neurips2026-neurips2026-aiforscience-share-7536581694188044288-_D18/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAWYanoB3v6LBvzsl2yoURQhWXCfmJ-wPS0",
+      "image": "real_ai_at_neurips_2026_1797132845254.jpg"
+    },
+    {
       "title": "NSF grants REAL AI $1M award to investigate the mathematical foundations of AI",
       "date": "Oct 2026",
       "content": "Co-PIs Nina Miolane, Haewon Jeong, Yao Qin, and Sanjukta Krishnagopal, were awarded $1M award to study how AI models learn higher-order interactions in real physical systems.",
